@@ -1,13 +1,17 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # =====================================================
 # 1️⃣ Define Connection Variables (EDIT THESE)
 # =====================================================
 
-sqlserver_host = "your-sql-server.database.windows.net"
+sqlserver_host = "databricks-1.czc4agq4008g.ap-south-1.rds.amazonaws.com"
 sqlserver_port = "1433"
-sqlserver_database = "your_database"
-sqlserver_user = "your_username"
-sqlserver_password = "your_password"
+sqlserver_database = "banking_db"
+sqlserver_user = "admin"
+sqlserver_password = "databricks123"
 
 # Secret scope name (will be created if not exists)
 secret_scope_name = "banking-scope"
