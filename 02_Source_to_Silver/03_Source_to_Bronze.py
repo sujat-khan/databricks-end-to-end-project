@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # =====================================================
 # 1️⃣ Widgets
 # =====================================================
@@ -140,7 +144,7 @@ try:
 
         config = json.loads(secret_json)
 
-        jdbc_url = f"jdbc:sqlserver://{config['host']}:{config['port']};database={config['database']}"
+        jdbc_url = f"jdbc:sqlserver://{config['host']}:{config['port']};database={config['database']};encrypt=true;trustServerCertificate=true"
 
         jdbc_properties = {
             "user": config["user"],
