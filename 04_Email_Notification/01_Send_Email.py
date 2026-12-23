@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 dbutils.widgets.text("run_id", "")
 job_run_id = dbutils.widgets.get("run_id")
 
@@ -110,32 +114,60 @@ gmail_api_key = dbutils.secrets.get(
 
 # COMMAND ----------
 
-import smtplib
+import base64
+import json
+import requests
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 
-# Gmail account
-EMAIL = "databeli13@gmail.com"
-APP_PASSWORD = gmail_api_key
+# Gmail API (OAuth2) credentials from secret scope
+EMAIL = "khansujat24@gmail.com"
+CLIENT_ID = dbutils.secrets.get("banking-scope", "gmail_api_key")
+CLIENT_SECRET = dbutils.secrets.get("banking-scope", "gmail_client_secret")
+REFRESH_TOKEN = dbutils.secrets.get("banking-scope", "gmail_refresh_token")
 
 # Receiver
-to_email = "databeli13@gmail.com"
+to_email = "khansujat24@gmail.com"
 
 # Create message
 msg = MIMEMultipart()
 msg["From"] = EMAIL
 msg["To"] = to_email
 msg["Subject"] = subject
-
 msg.attach(MIMEText(body, "html"))
 
-try:
-    with smtplib.SMTP("smtp.gmail.com", 587) as server:
-        server.starttls()
-        server.login(EMAIL, APP_PASSWORD)
-        server.send_message(msg)
+raw_message = base64.urlsafe_b64encode(msg.as_bytes()).decode("utf-8")
 
-    print("✅ Email sent successfully!")
+try:
+    # Exchange refresh token for a short-lived access token (HTTPS, port 443)
+    token_resp = requests.post(
+        "https://oauth2.googleapis.com/token",
+        data={
+            "client_id": CLIENT_ID,
+            "client_secret": CLIENT_SECRET,
+            "refresh_token": REFRESH_TOKEN,
+            "grant_type": "refresh_token",
+        },
+        timeout=30,
+    )
+    token_resp.raise_for_status()
+    access_token = token_resp.json()["access_token"]
+
+    # Send via Gmail API
+    send_resp = requests.post(
+        "https://gmail.googleapis.com/gmail/v1/users/me/messages/send",
+        headers={
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+        },
+        data=json.dumps({"raw": raw_message}),
+        timeout=30,
+    )
+
+    if send_resp.status_code == 200:
+        print("✅ Email sent successfully! Message ID:", send_resp.json().get("id"))
+    else:
+        print("❌ Gmail API error:", send_resp.status_code, send_resp.text)
 
 except Exception as e:
     print("❌ Error sending email:", e)

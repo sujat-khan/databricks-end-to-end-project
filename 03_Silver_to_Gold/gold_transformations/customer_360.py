@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %sql
 # MAGIC CREATE OR REPLACE TABLE banking.gold.customer_360 AS
 # MAGIC

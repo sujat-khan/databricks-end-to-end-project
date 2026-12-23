@@ -170,7 +170,7 @@ try:
     elif source_system == "blob":
 
         source_df = (
-            spark.readStream
+            spark.readStream #autoloader
             .format("cloudFiles")
             .option("cloudFiles.format", "csv")
             .option(

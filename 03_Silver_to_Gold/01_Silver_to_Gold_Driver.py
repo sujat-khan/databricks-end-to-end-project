@@ -1,9 +1,19 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 import json
 from datetime import datetime
+from pyspark.sql.functions import col
 
-dbutils.widgets.text("run_id", "")
-dbutils.widgets.text("table_metadata", "")
+dbutils.widgets.text("run_id", "123456")
+dbutils.widgets.text(
+    "table_metadata",
+    "{'table_id': '7', 'table_name': 'customer_360', 'source_system': 'silver', "
+    "'target_layer': 'gold', 'gold_schema': 'gold', 'active_flag': 'True', "
+    "'load_order': '1', 'created_at': '2026-12-23 07:43:20.34675'}"
+)
 
 run_id = dbutils.widgets.get("run_id")
 table_metadata = dbutils.widgets.get("table_metadata")
@@ -13,8 +23,27 @@ if not run_id or not table_metadata:
 
 table_metadata = json.loads(table_metadata.replace("'", '"'))
 
-table_id = table_metadata["table_id"]
+if "table_name" not in table_metadata:
+    raise ValueError(
+        f"table_metadata is missing required key 'table_name'. "
+        f"Keys received: {list(table_metadata.keys())}"
+    )
+
 table_name = table_metadata["table_name"]
+table_id = table_metadata.get("table_id")
+
+if table_id is None:
+    rows = (
+        spark.table("banking.metadata.tables")
+        .filter((col("table_name") == table_name) & (col("target_layer") == "gold"))
+        .select("table_id")
+        .collect()
+    )
+    if not rows:
+        raise ValueError(
+            f"No gold table named '{table_name}' found in banking.metadata.tables"
+        )
+    table_id = rows[0]["table_id"]
 
 start_time = datetime.utcnow()
 
