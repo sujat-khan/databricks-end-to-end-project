@@ -4,21 +4,7 @@ A metadata-driven, medallion-architecture data pipeline that ingests banking dat
 
 ## Architecture
 
-```
-SQL Server (JDBC)  ──┐
-                     ├─► 02_Source_to_Silver ──► banking.bronze ──► banking.silver ──► 03_Silver_to_Gold ──► banking.gold ──► 05_Dashboard (AI/BI)
-Azure Blob (CSV)  ──┘         (Auto Loader +                      (MERGE / dedup,        (gold                  (NeoBank_Dashboard)
-                               watermark-based                    business keys)           transformations)
-                               incremental JDBC)
-
-                                    ▲                                                    │
-                                    │                                                    ▼
-                        01_Setup_Metadata                                        04_Email_Notification
-                     (banking catalog, schemas,                        (Gmail API status email per run,
-                      metadata tables, volume)                        driven by pipeline_runs audit)
-
-                     Orchestration: Neobank_Master_job ──► NeoBank_Source_to_Silver ──► NeoBank_Silver_to_gold
-```
+![NeoBank End-to-End Medallion Architecture](assets/diagrams/01_architecture.svg)
 
 The pipeline is **metadata-driven**: no table is hard-coded in ingestion or transformation code. A registry of tables plus per-table parameters drives what gets loaded, how it is loaded (MERGE vs APPEND), which keys dedup on, and which watermark column tracks incremental loads. Adding a new table is a metadata insert, not a code change.
 
@@ -56,6 +42,8 @@ databricks-end-to-end-project/
 * **`table_watermarks`** — last-loaded high-water mark per table, powering incremental JDBC loads.
 * **`pipeline_runs`** — audit of every run and table: status, start/end, and record counts. Also feeds the email notification report.
 
+![Metadata Schema Entity Relationships](assets/diagrams/02_metadata_er.svg)
+
 ### Silver layer (`banking.silver`)
 
 | Table | Source | Ingestion pattern |
@@ -63,7 +51,7 @@ databricks-end-to-end-project/
 | `customers` | SQL Server | Watermark-based incremental JDBC |
 | `accounts` | SQL Server | Watermark-based incremental JDBC |
 | `transactions` | SQL Server | Watermark-based incremental JDBC |
-| `branches` | SQL Server | Watermark-based incremental JDBC |
+| `branches` | SQL Server | Full load JDBC |
 | `credit_bureau_reports` | Azure Blob (CSV) | Auto Loader |
 | `payment_gateway_logs` | Azure Blob (CSV) | Auto Loader |
 
@@ -75,6 +63,8 @@ databricks-end-to-end-project/
 * **`daily_bank_kpi`** — day-level KPIs for the dashboard
 * **`risk_customer_summary`** — customers flagged for risk based on credit bureau and transaction behaviour
 
+![Silver to Gold to Dashboard Data Lineage](assets/diagrams/03_gold_lineage.svg)
+
 ## Orchestration
 
 Three Lakeflow Jobs chain the pipeline end to end:
@@ -84,6 +74,14 @@ Three Lakeflow Jobs chain the pipeline end to end:
 3. **`NeoBank_Silver_to_gold`** — runs the gold transformation driver.
 
 A shared `run_id` is passed between jobs, so every table load is recorded in `pipeline_runs` and the email notification reports on that run's audit rows.
+
+![Lakeflow Jobs Orchestration Pipeline](assets/diagrams/04_orchestration.svg)
+
+### Source → Bronze → Silver Execution Flow
+
+Each active table in `banking.metadata.tables` runs dynamically through this metadata-driven pipeline:
+
+![Source to Bronze to Silver Ingestion Pipeline](assets/diagrams/05_ingestion_flow.svg)
 
 ## Email Notification
 

@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" fill="none">
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <marker id="arrow-source" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/></marker><marker id="arrow-bronze" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fb923c"/></marker><marker id="arrow-silver" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#cbd5e1"/></marker><marker id="arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/></marker><marker id="arrow-meta" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8"/></marker><marker id="arrow-job" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf"/></marker><marker id="arrow-bi" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/></marker><marker id="arrow-alert" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/></marker><marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/></marker><marker id="arrow-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/></marker>
+    
+  </defs>
+
+  <!-- Background Card -->
+  <rect x="1" y="1" width="1278" height="618" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="1" y="1" width="1278" height="618" rx="16" fill="url(#dotGrid)" opacity="0.65"/>
+  <rect x="1" y="1" width="1278" height="5" rx="2.5" fill="url(#headerAccent)"/>
+
+  <!-- Header -->
+  <g transform="translate(32, 34)">
+    <text x="0" y="0" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="22" font-weight="700" fill="#f8fafc" letter-spacing="-0.3">Silver → Gold → Dashboard Data Lineage</text>
+    <text x="0" y="23" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="13" fill="#94a3b8">Exact table-level dependencies derived from 03_Silver_to_Gold/gold_transformations and NeoBank_Dashboard.lvdash.json</text>
+  </g>
+  <g transform="translate(1248, 32)">
+    <rect x="-106" y="-14" width="106" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="-52.8" y="3.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">LINEAGE MAP</text>
+  </g>
+  <line x1="32" y1="74" x2="1248" y2="74" stroke="#1e293b" stroke-width="1.5"/>
+
+  <g><rect x="32" y="108" width="300" height="474" rx="12" fill="#cbd5e1" fill-opacity="0.045" stroke="#cbd5e1" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="6 4"/><rect x="46" y="98" width="176.4" height="20" rx="10" fill="#0f172a" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1"/><text x="134.2" y="111.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="700" fill="#cbd5e1" letter-spacing="0.4">SILVER · banking.silver</text></g>
+<g><rect x="460" y="108" width="360" height="474" rx="12" fill="#facc15" fill-opacity="0.045" stroke="#facc15" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="6 4"/><rect x="474" y="98" width="149.2" height="20" rx="10" fill="#0f172a" stroke="#facc15" stroke-opacity="0.65" stroke-width="1"/><text x="548.6" y="111.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="700" fill="#facc15" letter-spacing="0.4">GOLD · banking.gold</text></g>
+<g><rect x="948" y="108" width="300" height="474" rx="12" fill="#34d399" fill-opacity="0.045" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="6 4"/><rect x="962" y="98" width="196.8" height="20" rx="10" fill="#0f172a" stroke="#34d399" stroke-opacity="0.65" stroke-width="1"/><text x="1060.4" y="111.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="700" fill="#34d399" letter-spacing="0.4">DASHBOARD · AI/BI LAKEVIEW</text></g>
+<g filter="url(#cardShadow)">
+<rect x="52" y="136" width="260" height="56" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+<rect x="52" y="146" width="4" height="36" rx="2" fill="#cbd5e1"/>
+<text x="68" y="162" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">customers</text>
+<text x="68" y="184" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">SQL Server · MERGE</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="52" y="210" width="260" height="56" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+<rect x="52" y="220" width="4" height="36" rx="2" fill="#cbd5e1"/>
+<text x="68" y="236" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">accounts</text>
+<text x="68" y="258" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">SQL Server · MERGE</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="52" y="284" width="260" height="56" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+<rect x="52" y="294" width="4" height="36" rx="2" fill="#cbd5e1"/>
+<text x="68" y="310" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">transactions</text>
+<text x="68" y="332" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">SQL Server · APPEND</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="52" y="358" width="260" height="56" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+<rect x="52" y="368" width="4" height="36" rx="2" fill="#cbd5e1"/>
+<text x="68" y="384" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">branches</text>
+<text x="68" y="406" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">SQL Server · FULL</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="52" y="432" width="260" height="56" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+<rect x="52" y="442" width="4" height="36" rx="2" fill="#cbd5e1"/>
+<text x="68" y="458" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">credit_bureau_reports</text>
+<text x="68" y="480" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">Blob CSV · MERGE</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="52" y="506" width="260" height="56" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+<rect x="52" y="516" width="4" height="36" rx="2" fill="#cbd5e1"/>
+<text x="68" y="532" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">payment_gateway_logs</text>
+<text x="68" y="554" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">Blob CSV · APPEND</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="480" y="136" width="320" height="68" rx="10" fill="#271f06" stroke="#ca8a04" stroke-width="1.4"/>
+<rect x="480" y="146" width="4" height="48" rx="2" fill="#facc15"/>
+<text x="496" y="162" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">customer_360</text>
+<rect x="724.0" y="148" width="66.0" height="18" rx="9" fill="#0f172a" stroke="#facc15" stroke-opacity="0.55" stroke-width="1"/><text x="757.0" y="160.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#facc15">DASHBOARD</text>
+<text x="496" y="184" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#fef08a" opacity="0.9">Customer profile, balance, txns &amp; risk</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="480" y="226" width="320" height="68" rx="10" fill="#271f06" stroke="#ca8a04" stroke-width="1.4"/>
+<rect x="480" y="236" width="4" height="48" rx="2" fill="#facc15"/>
+<text x="496" y="252" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">branch_performance</text>
+<rect x="724.0" y="238" width="66.0" height="18" rx="9" fill="#0f172a" stroke="#facc15" stroke-opacity="0.55" stroke-width="1"/><text x="757.0" y="250.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#facc15">DASHBOARD</text>
+<text x="496" y="274" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#fef08a" opacity="0.9">Deposits, customers &amp; txns per branch</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="480" y="316" width="320" height="68" rx="10" fill="#271f06" stroke="#ca8a04" stroke-width="1.4"/>
+<rect x="480" y="326" width="4" height="48" rx="2" fill="#facc15"/>
+<text x="496" y="342" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">transaction_channel_summary</text>
+<rect x="724.0" y="328" width="66.0" height="18" rx="9" fill="#0f172a" stroke="#facc15" stroke-opacity="0.55" stroke-width="1"/><text x="757.0" y="340.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#facc15">DASHBOARD</text>
+<text x="496" y="364" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#fef08a" opacity="0.9">Gateway success/fail &amp; latency metrics</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="480" y="406" width="320" height="68" rx="10" fill="#271f06" stroke="#ca8a04" stroke-width="1.4"/>
+<rect x="480" y="416" width="4" height="48" rx="2" fill="#facc15"/>
+<text x="496" y="432" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">daily_bank_kpi</text>
+<rect x="718.0" y="418" width="72.0" height="18" rx="9" fill="#0f172a" stroke="#facc15" stroke-opacity="0.55" stroke-width="1"/><text x="754.0" y="430.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#facc15">GOLD TABLE</text>
+<text x="496" y="454" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#fef08a" opacity="0.9">Daily bank-wide KPIs &amp; avg credit score</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="480" y="496" width="320" height="68" rx="10" fill="#271f06" stroke="#ca8a04" stroke-width="1.4"/>
+<rect x="480" y="506" width="4" height="48" rx="2" fill="#facc15"/>
+<text x="496" y="522" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">risk_customer_summary</text>
+<rect x="718.0" y="508" width="72.0" height="18" rx="9" fill="#0f172a" stroke="#facc15" stroke-opacity="0.55" stroke-width="1"/><text x="754.0" y="520.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#facc15">GOLD TABLE</text>
+<text x="496" y="544" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#fef08a" opacity="0.9">Risk grade counts &amp; overdue exposure</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="968" y="136" width="260" height="92" rx="10" fill="#09261b" stroke="#059669" stroke-width="1.4"/>
+<rect x="968" y="146" width="4" height="72" rx="2" fill="#34d399"/>
+<g transform="translate(984, 151)"><path d="M2 14H14" stroke="#34d399" stroke-width="1.5" stroke-linecap="round"/><rect x="3" y="8" width="2.5" height="6" rx="0.5" fill="#34d399"/><rect x="6.75" y="4.5" width="2.5" height="9.5" rx="0.5" fill="#34d399"/><rect x="10.5" y="2" width="2.5" height="12" rx="0.5" fill="#34d399"/></g>
+<text x="1006" y="162" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">Customer &amp; Risk Views</text>
+<rect x="1182.0" y="148" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55" stroke-width="1"/><text x="1200.0" y="160.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#34d399">VIEW</text>
+<text x="984" y="184" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#a7f3d0" opacity="0.9">Total Customers · Deposits · Txns</text>
+<text x="984" y="200.5" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#a7f3d0" opacity="0.9">High Risk · Segment · Top 10</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="968" y="256" width="260" height="92" rx="10" fill="#09261b" stroke="#059669" stroke-width="1.4"/>
+<rect x="968" y="266" width="4" height="72" rx="2" fill="#34d399"/>
+<g transform="translate(984, 271)"><path d="M2 14H14" stroke="#34d399" stroke-width="1.5" stroke-linecap="round"/><rect x="3" y="8" width="2.5" height="6" rx="0.5" fill="#34d399"/><rect x="6.75" y="4.5" width="2.5" height="9.5" rx="0.5" fill="#34d399"/><rect x="10.5" y="2" width="2.5" height="12" rx="0.5" fill="#34d399"/></g>
+<text x="1006" y="282" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">Branch Views</text>
+<rect x="1182.0" y="268" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55" stroke-width="1"/><text x="1200.0" y="280.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#34d399">VIEW</text>
+<text x="984" y="304" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#a7f3d0" opacity="0.9">Branch Deposits · Customers</text>
+<text x="984" y="320.5" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#a7f3d0" opacity="0.9">Branch Transaction Volume</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="968" y="376" width="260" height="92" rx="10" fill="#09261b" stroke="#059669" stroke-width="1.4"/>
+<rect x="968" y="386" width="4" height="72" rx="2" fill="#34d399"/>
+<g transform="translate(984, 391)"><path d="M2 14H14" stroke="#34d399" stroke-width="1.5" stroke-linecap="round"/><rect x="3" y="8" width="2.5" height="6" rx="0.5" fill="#34d399"/><rect x="6.75" y="4.5" width="2.5" height="9.5" rx="0.5" fill="#34d399"/><rect x="10.5" y="2" width="2.5" height="12" rx="0.5" fill="#34d399"/></g>
+<text x="1006" y="402" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">Gateway &amp; Device Views</text>
+<rect x="1182.0" y="388" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55" stroke-width="1"/><text x="1200.0" y="400.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#34d399">VIEW</text>
+<text x="984" y="424" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#a7f3d0" opacity="0.9">Success vs Failed by Gateway</text>
+<text x="984" y="440.5" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.5" fill="#a7f3d0" opacity="0.9">Transactions by Device Type</text>
+</g>
+<rect x="968" y="496" width="260" height="68" rx="10" fill="#131c2e" stroke="#334155" stroke-dasharray="4 3" stroke-width="1"/>
+<text x="984" y="520" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="11" font-weight="700" fill="#cbd5e1">Additional Gold Tables</text>
+<text x="984" y="538" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5" fill="#94a3b8">daily_bank_kpi &amp; risk_customer_summary</text>
+<text x="984" y="553" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#64748b">Available in SQL / ready for BI expansion</text>
+<path d="M 312 164 C 377 164, 415 170, 480 170" stroke="#facc15" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="164" r="2.8" fill="#facc15"/>
+<circle cx="480" cy="170" r="2.8" fill="#facc15"/>
+<path d="M 312 238 C 377 238, 415 170, 480 170" stroke="#facc15" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="238" r="2.8" fill="#facc15"/>
+<circle cx="480" cy="170" r="2.8" fill="#facc15"/>
+<path d="M 312 312 C 377 312, 415 170, 480 170" stroke="#facc15" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="312" r="2.8" fill="#facc15"/>
+<circle cx="480" cy="170" r="2.8" fill="#facc15"/>
+<path d="M 312 386 C 377 386, 415 170, 480 170" stroke="#facc15" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="386" r="2.8" fill="#facc15"/>
+<circle cx="480" cy="170" r="2.8" fill="#facc15"/>
+<path d="M 312 460 C 377 460, 415 170, 480 170" stroke="#facc15" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="460" r="2.8" fill="#facc15"/>
+<circle cx="480" cy="170" r="2.8" fill="#facc15"/>
+<path d="M 312 386 C 377 386, 415 260, 480 260" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="386" r="2.8" fill="#38bdf8"/>
+<circle cx="480" cy="260" r="2.8" fill="#38bdf8"/>
+<path d="M 312 164 C 377 164, 415 260, 480 260" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="164" r="2.8" fill="#38bdf8"/>
+<circle cx="480" cy="260" r="2.8" fill="#38bdf8"/>
+<path d="M 312 238 C 377 238, 415 260, 480 260" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="238" r="2.8" fill="#38bdf8"/>
+<circle cx="480" cy="260" r="2.8" fill="#38bdf8"/>
+<path d="M 312 312 C 377 312, 415 260, 480 260" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="312" r="2.8" fill="#38bdf8"/>
+<circle cx="480" cy="260" r="2.8" fill="#38bdf8"/>
+<path d="M 312 312 C 377 312, 415 350, 480 350" stroke="#2dd4bf" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="312" r="2.8" fill="#2dd4bf"/>
+<circle cx="480" cy="350" r="2.8" fill="#2dd4bf"/>
+<path d="M 312 534 C 377 534, 415 350, 480 350" stroke="#2dd4bf" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="534" r="2.8" fill="#2dd4bf"/>
+<circle cx="480" cy="350" r="2.8" fill="#2dd4bf"/>
+<path d="M 312 312 C 377 312, 415 440, 480 440" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="312" r="2.8" fill="#c084fc"/>
+<circle cx="480" cy="440" r="2.8" fill="#c084fc"/>
+<path d="M 312 164 C 377 164, 415 440, 480 440" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="164" r="2.8" fill="#c084fc"/>
+<circle cx="480" cy="440" r="2.8" fill="#c084fc"/>
+<path d="M 312 238 C 377 238, 415 440, 480 440" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="238" r="2.8" fill="#c084fc"/>
+<circle cx="480" cy="440" r="2.8" fill="#c084fc"/>
+<path d="M 312 460 C 377 460, 415 440, 480 440" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="460" r="2.8" fill="#c084fc"/>
+<circle cx="480" cy="440" r="2.8" fill="#c084fc"/>
+<path d="M 312 460 C 377 460, 415 530, 480 530" stroke="#fb7185" stroke-opacity="0.65" stroke-width="1.8" fill="none"/>
+<circle cx="312" cy="460" r="2.8" fill="#fb7185"/>
+<circle cx="480" cy="530" r="2.8" fill="#fb7185"/>
+<path d="M 800.0 170.0 C 884.0 170.0, 884.0 182.0, 968.0 182.0" stroke="#34d399" stroke-width="2.2" opacity="0.9"  fill="none" marker-end="url(#arrow-bi)"/>
+<path d="M 800.0 260.0 C 884.0 260.0, 884.0 302.0, 968.0 302.0" stroke="#34d399" stroke-width="2.2" opacity="0.9"  fill="none" marker-end="url(#arrow-bi)"/>
+<path d="M 800.0 350.0 C 884.0 350.0, 884.0 422.0, 968.0 422.0" stroke="#34d399" stroke-width="2.2" opacity="0.9"  fill="none" marker-end="url(#arrow-bi)"/>
+<line x1="32" y1="599" x2="50" y2="599" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56" y="602" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" fill="#cbd5e1">customer_360</text>
+<line x1="164.0" y1="599" x2="182.0" y2="599" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+<text x="188.0" y="602" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" fill="#cbd5e1">branch_performance</text>
+<line x1="335.0" y1="599" x2="353.0" y2="599" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+<text x="359.0" y="602" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" fill="#cbd5e1">transaction_channel_summary</text>
+<line x1="564.5" y1="599" x2="582.5" y2="599" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round"/>
+<text x="588.5" y="602" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" fill="#cbd5e1">daily_bank_kpi</text>
+<line x1="709.5" y1="599" x2="727.5" y2="599" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/>
+<text x="733.5" y="602" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" fill="#cbd5e1">risk_customer_summary</text>
+</svg>

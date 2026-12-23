@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <marker id="arrow-source" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/></marker><marker id="arrow-bronze" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fb923c"/></marker><marker id="arrow-silver" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#cbd5e1"/></marker><marker id="arrow-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/></marker><marker id="arrow-meta" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8"/></marker><marker id="arrow-job" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf"/></marker><marker id="arrow-bi" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/></marker><marker id="arrow-alert" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/></marker><marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/></marker><marker id="arrow-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/></marker>
+    
+  </defs>
+
+  <!-- Background Card -->
+  <rect x="1" y="1" width="1278" height="638" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="1" y="1" width="1278" height="638" rx="16" fill="url(#dotGrid)" opacity="0.65"/>
+  <rect x="1" y="1" width="1278" height="5" rx="2.5" fill="url(#headerAccent)"/>
+
+  <!-- Header -->
+  <g transform="translate(32, 34)">
+    <text x="0" y="0" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="22" font-weight="700" fill="#f8fafc" letter-spacing="-0.3">Source → Bronze → Silver Ingestion Pipeline</text>
+    <text x="0" y="23" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="13" fill="#94a3b8">Per-table dynamic execution path supporting JDBC incremental/full loads, Auto Loader streaming, and Delta MERGE/APPEND/FULL writes</text>
+  </g>
+  <g transform="translate(1248, 32)">
+    <rect x="-136" y="-14" width="136" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="-68.0" y="3.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">METADATA-DRIVEN</text>
+  </g>
+  <line x1="32" y1="74" x2="1248" y2="74" stroke="#1e293b" stroke-width="1.5"/>
+
+  <g><rect x="28" y="108" width="224" height="496" rx="12" fill="#818cf8" fill-opacity="0.045" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="6 4"/><rect x="42" y="98" width="135.6" height="20" rx="10" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.65" stroke-width="1"/><text x="109.8" y="111.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="700" fill="#818cf8" letter-spacing="0.4">1 · AUDIT &amp; STATE</text></g>
+<g><rect x="280" y="108" width="320" height="496" rx="12" fill="#fb923c" fill-opacity="0.045" stroke="#fb923c" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="6 4"/><rect x="294" y="98" width="149.2" height="20" rx="10" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.65" stroke-width="1"/><text x="368.6" y="111.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="700" fill="#fb923c" letter-spacing="0.4">2 · SOURCE → BRONZE</text></g>
+<g><rect x="628" y="108" width="356" height="496" rx="12" fill="#cbd5e1" fill-opacity="0.045" stroke="#cbd5e1" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="6 4"/><rect x="642" y="98" width="149.2" height="20" rx="10" fill="#0f172a" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1"/><text x="716.6" y="111.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="700" fill="#cbd5e1" letter-spacing="0.4">3 · BRONZE → SILVER</text></g>
+<g><rect x="1012" y="108" width="240" height="496" rx="12" fill="#2dd4bf" fill-opacity="0.045" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="6 4"/><rect x="1026" y="98" width="162.8" height="20" rx="10" fill="#0f172a" stroke="#2dd4bf" stroke-opacity="0.65" stroke-width="1"/><text x="1107.4" y="111.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="700" fill="#2dd4bf" letter-spacing="0.4">4 · WATERMARK &amp; AUDIT</text></g>
+<g filter="url(#cardShadow)">
+<rect x="44" y="152" width="192" height="100" rx="10" fill="#18173d" stroke="#4f46e5" stroke-width="1.4"/>
+<rect x="44" y="162" width="4" height="80" rx="2" fill="#818cf8"/>
+<text x="60" y="178" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Log INPROGRESS</text>
+<rect x="184.0" y="164" width="42.0" height="18" rx="9" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1"/><text x="205.0" y="176.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#818cf8">START</text>
+<text x="60" y="200" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">INSERT / UPDATE</text>
+<text x="60" y="216" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">banking.metadata.</text>
+<text x="60" y="232" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">pipeline_runs</text>
+<text x="60" y="248" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">layer = &#x27;Silver&#x27;</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="44" y="300" width="192" height="108" rx="10" fill="#18173d" stroke="#4f46e5" stroke-width="1.4"/>
+<rect x="44" y="310" width="4" height="88" rx="2" fill="#818cf8"/>
+<text x="60" y="326" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Fetch Watermark</text>
+<rect x="184.0" y="312" width="42.0" height="18" rx="9" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1"/><text x="205.0" y="324.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#818cf8">STATE</text>
+<text x="60" y="348" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">If APPEND or MERGE:</text>
+<text x="60" y="364" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">SELECT last_watermark</text>
+<text x="60" y="380" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">FROM metadata.</text>
+<text x="60" y="396" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">table_watermarks</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="44" y="456" width="192" height="100" rx="10" fill="#0c2238" stroke="#0284c7" stroke-width="1.4"/>
+<rect x="44" y="466" width="4" height="80" rx="2" fill="#38bdf8"/>
+<text x="60" y="482" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Secret Lookup</text>
+<rect x="178.0" y="468" width="48.0" height="18" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/><text x="202.0" y="480.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#38bdf8">SECRET</text>
+<text x="60" y="504" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">banking-scope /</text>
+<text x="60" y="520" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">sqlserver-connection</text>
+<text x="60" y="536" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">-json (host, db, user,</text>
+<text x="60" y="552" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">pwd, JDBC driver)</text>
+</g>
+<path d="M 140.0 252.0 L 140.0 300.0" stroke="#818cf8" stroke-width="2.0" opacity="0.9"  fill="none" marker-end="url(#arrow-meta)"/>
+<path d="M 140.0 408.0 L 140.0 456.0" stroke="#38bdf8" stroke-width="1.6" opacity="0.9" stroke-dasharray="5 4" fill="none" marker-end="url(#arrow-source)"/>
+<g><rect x="358.4" y="134.0" width="163.2" height="20" rx="10.0" fill="#131c2e" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1"/><text x="440.0" y="147.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="600" fill="#cbd5e1">Branch on source_system</text></g>
+<g filter="url(#cardShadow)">
+<rect x="304" y="174" width="278" height="114" rx="10" fill="#0c2238" stroke="#0284c7" stroke-width="1.4"/>
+<rect x="304" y="184" width="4" height="94" rx="2" fill="#38bdf8"/>
+<text x="320" y="200" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">sqlserver (JDBC)</text>
+<rect x="536.0" y="186" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/><text x="554.0" y="198.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#38bdf8">JDBC</text>
+<text x="320" y="222" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">Incremental query when watermark set:</text>
+<text x="320" y="238" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">WHERE watermark_col after last_watermark</text>
+<text x="320" y="254" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">Full SELECT otherwise (e.g. branches)</text>
+<text x="320" y="270" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">Write Delta mode(&#x27;append&#x27;) → bronze</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="304" y="314" width="278" height="114" rx="10" fill="#0c2238" stroke="#0284c7" stroke-width="1.4"/>
+<rect x="304" y="324" width="4" height="94" rx="2" fill="#38bdf8"/>
+<text x="320" y="340" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">blob (Auto Loader)</text>
+<rect x="524.0" y="326" width="48.0" height="18" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/><text x="548.0" y="338.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#38bdf8">STREAM</text>
+<text x="320" y="362" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">readStream.format(&#x27;cloudFiles&#x27;) CSV</text>
+<text x="320" y="378" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">schemaLocation: /Volumes/.../_schema</text>
+<text x="320" y="394" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">checkpointLocation: /.../_checkpoints</text>
+<text x="320" y="410" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#bae6fd" opacity="0.9">trigger(availableNow=True) → bronze</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="304" y="462" width="278" height="102" rx="10" fill="#2b160a" stroke="#c2410c" stroke-width="1.4"/>
+<rect x="304" y="472" width="4" height="82" rx="2" fill="#fb923c"/>
+<text x="320" y="488" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">banking.bronze.&lt;table&gt;</text>
+<rect x="530.0" y="474" width="42.0" height="18" rx="9" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1"/><text x="551.0" y="486.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#fb923c">DELTA</text>
+<text x="320" y="510" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#fed7aa" opacity="0.9">Raw append-only Delta table</text>
+<text x="320" y="526" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#fed7aa" opacity="0.9">Enriched with insert_timestamp</text>
+<text x="320" y="542" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#fed7aa" opacity="0.9">Zero destructive overwrites</text>
+<text x="320" y="558" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#fed7aa" opacity="0.9">On error → mark FAILED in pipeline_runs</text>
+</g>
+<path d="M 236.0 354.0 C 270.0 354.0, 270.0 231.0, 304.0 231.0" stroke="#38bdf8" stroke-width="1.9" opacity="0.9"  fill="none" marker-end="url(#arrow-source)"/>
+<path d="M 236.0 354.0 C 270.0 354.0, 270.0 371.0, 304.0 371.0" stroke="#38bdf8" stroke-width="1.9" opacity="0.9"  fill="none" marker-end="url(#arrow-source)"/>
+<path d="M 304 268 L 292 268 L 292 513 L 304 513" stroke="#fb923c" stroke-width="1.8" fill="none" marker-end="url(#arrow-bronze)"/>
+<path d="M 443.0 428.0 L 443.0 462.0" stroke="#fb923c" stroke-width="2.0" opacity="0.9"  fill="none" marker-end="url(#arrow-bronze)"/>
+<g filter="url(#cardShadow)">
+<rect x="648" y="146" width="316" height="86" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+<rect x="648" y="156" width="4" height="66" rx="2" fill="#cbd5e1"/>
+<text x="664" y="172" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Read &amp; Prepare Bronze</text>
+<rect x="918.0" y="158" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="1"/><text x="936.0" y="170.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#cbd5e1">PREP</text>
+<text x="664" y="194" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">Filter rows after last_watermark (if incremental)</text>
+<text x="664" y="210" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">Add insert_timestamp &amp; update_timestamp</text>
+<text x="664" y="226" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#e2e8f0" opacity="0.9">Count records_read for audit logging</text>
+</g>
+<path d="M 806 232 L 806 250" stroke="#94a3b8" stroke-width="1.6" fill="none"/>
+<path d="M 698 260 L 636 260 L 636 539" stroke="#64748b" stroke-width="1.6" fill="none"/>
+<g><rect x="692.4" y="250.0" width="227.2" height="20" rx="10.0" fill="#131c2e" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1"/><text x="806.0" y="263.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="600" fill="#cbd5e1">Branch on tableExists &amp; load_type</text></g>
+<g filter="url(#cardShadow)">
+<rect x="648" y="286" width="316" height="62" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+<rect x="648" y="296" width="4" height="42" rx="2" fill="#cbd5e1"/>
+<text x="664" y="312" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">First Load</text>
+<rect x="918.0" y="298" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="1"/><text x="936.0" y="310.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#cbd5e1">MODE</text>
+<text x="664" y="334" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.2" fill="#e2e8f0" opacity="0.9">Table missing → overwrite Delta table</text>
+</g>
+<path d="M 636 317 L 648 317" stroke="#cbd5e1" stroke-width="1.6" fill="none" marker-end="url(#arrow-silver)"/>
+<g filter="url(#cardShadow)">
+<rect x="648" y="360" width="316" height="62" rx="10" fill="#0c2238" stroke="#0284c7" stroke-width="1.4"/>
+<rect x="648" y="370" width="4" height="42" rx="2" fill="#38bdf8"/>
+<text x="664" y="386" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">FULL</text>
+<rect x="918.0" y="372" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/><text x="936.0" y="384.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#38bdf8">MODE</text>
+<text x="664" y="408" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.2" fill="#bae6fd" opacity="0.9">overwrite + overwriteSchema = true</text>
+</g>
+<path d="M 636 391 L 648 391" stroke="#38bdf8" stroke-width="1.6" fill="none" marker-end="url(#arrow-source)"/>
+<g filter="url(#cardShadow)">
+<rect x="648" y="434" width="316" height="62" rx="10" fill="#0a2523" stroke="#0d9488" stroke-width="1.4"/>
+<rect x="648" y="444" width="4" height="42" rx="2" fill="#2dd4bf"/>
+<text x="664" y="460" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">APPEND</text>
+<rect x="918.0" y="446" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1"/><text x="936.0" y="458.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#2dd4bf">MODE</text>
+<text x="664" y="482" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.2" fill="#99f6e4" opacity="0.9">mode(&#x27;append&#x27;)  (txns, payment_logs)</text>
+</g>
+<path d="M 636 465 L 648 465" stroke="#2dd4bf" stroke-width="1.6" fill="none" marker-end="url(#arrow-job)"/>
+<g filter="url(#cardShadow)">
+<rect x="648" y="508" width="316" height="62" rx="10" fill="#271f06" stroke="#ca8a04" stroke-width="1.4"/>
+<rect x="648" y="518" width="4" height="42" rx="2" fill="#facc15"/>
+<text x="664" y="534" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">MERGE</text>
+<rect x="918.0" y="520" width="36.0" height="18" rx="9" fill="#0f172a" stroke="#facc15" stroke-opacity="0.55" stroke-width="1"/><text x="936.0" y="532.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#facc15">MODE</text>
+<text x="664" y="556" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10.2" fill="#fef08a" opacity="0.9">Delta upsert on primary_key (SCD1)</text>
+</g>
+<path d="M 636 539 L 648 539" stroke="#facc15" stroke-width="1.6" fill="none" marker-end="url(#arrow-gold)"/>
+<path d="M 582.0 513.0 C 615.0 513.0, 615.0 189.0, 648.0 189.0" stroke="#fb923c" stroke-width="2.0" opacity="0.9"  fill="none" marker-end="url(#arrow-bronze)"/>
+<g filter="url(#cardShadow)">
+<rect x="1028" y="174" width="208" height="134" rx="10" fill="#18173d" stroke="#4f46e5" stroke-width="1.4"/>
+<rect x="1028" y="184" width="4" height="114" rx="2" fill="#818cf8"/>
+<text x="1044" y="200" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Update Watermarks</text>
+<rect x="1184.0" y="186" width="42.0" height="18" rx="9" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1"/><text x="1205.0" y="198.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#818cf8">STATE</text>
+<text x="1044" y="222" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">APPEND / MERGE only:</text>
+<text x="1044" y="238" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">Compute max(watermark_col)</text>
+<text x="1044" y="254" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">MERGE INTO metadata.</text>
+<text x="1044" y="270" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">table_watermarks</text>
+<text x="1044" y="286" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#c7d2fe" opacity="0.9">Updates last_updated_at</text>
+</g>
+<g filter="url(#cardShadow)">
+<rect x="1028" y="360" width="208" height="146" rx="10" fill="#0a2523" stroke="#0d9488" stroke-width="1.4"/>
+<rect x="1028" y="370" width="4" height="126" rx="2" fill="#2dd4bf"/>
+<text x="1044" y="386" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Finalize Audit Row</text>
+<rect x="1172.0" y="372" width="54.0" height="18" rx="9" fill="#0f172a" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1"/><text x="1199.0" y="384.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#2dd4bf">FINALLY</text>
+<text x="1044" y="408" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#99f6e4" opacity="0.9">In finally block:</text>
+<text x="1044" y="424" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#99f6e4" opacity="0.9">UPDATE pipeline_runs SET</text>
+<text x="1044" y="440" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#99f6e4" opacity="0.9">  status = SUCCESS/FAILED</text>
+<text x="1044" y="456" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#99f6e4" opacity="0.9">  number_of_records</text>
+<text x="1044" y="472" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="10" fill="#99f6e4" opacity="0.9">  end_time · error_message</text>
+</g>
+<path d="M 1132.0 308.0 L 1132.0 360.0" stroke="#2dd4bf" stroke-width="2.0" opacity="0.9"  fill="none" marker-end="url(#arrow-job)"/>
+<path d="M 964 317 C 996 317, 996 241, 1028 241" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="1.5" fill="none" marker-end="url(#arrow-meta)"/>
+<path d="M 964 391 C 996 391, 996 241, 1028 241" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.5" fill="none" marker-end="url(#arrow-meta)"/>
+<path d="M 964 465 C 996 465, 996 241, 1028 241" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1.5" fill="none" marker-end="url(#arrow-meta)"/>
+<path d="M 964 539 C 996 539, 996 241, 1028 241" stroke="#facc15" stroke-opacity="0.7" stroke-width="1.5" fill="none" marker-end="url(#arrow-meta)"/>
+<text x="640" y="622" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#64748b">Executed per active table inside NeoBank_Source_to_Silver For-Each loop (03_Source_to_Bronze.py → 04_Bronze_to_Silver.py)</text>
+</svg>
